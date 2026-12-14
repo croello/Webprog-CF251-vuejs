@@ -1,15 +1,15 @@
 const app = Vue.createApp({
-   data() {
+  data() {
     return {
-     message: "Hello World!"
+      message: "Hello World!"
     }
-   }
-  })
-  
-  app.mount('#app')
+  }
+})
 
-  const app1 = Vue.createApp({
-   data() {
+app.mount('#app')
+
+const app1 = Vue.createApp({
+  data() {
     return {
       manyFoods: [
         {name: 'Burrito', url: 'img_burrito.svg'},
@@ -21,7 +21,7 @@ const app = Vue.createApp({
         {name: 'Rice', url: 'img_rice.svg'}
       ]
     }
-   }
-  })
-  
-  app.mount('#app1')
+  }
+})
+
+app1.mount('#app1')
